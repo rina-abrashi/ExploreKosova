@@ -1,0 +1,21 @@
+:root {
+  --primary-blue: #134280;
+  --accent-gold: #eab308;
+  --text-dark: #1e293b;
+  --text-muted: #475569;
+  --bg-light: #f8fafc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
