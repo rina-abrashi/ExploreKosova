@@ -145,20 +145,3 @@ body {
 .search-results-item:hover{
   background: #e2e8f0;
 }
-//
-.hero {
-  width: 100%;
-  min-height: 100vh;              
-  margin: 0;
-  padding: 0;
-  background-image: url("Kosova.jpg");   
-  background-size: cover;         
-  background-position: center bottom;  
-  background-repeat: no-repeat;
-}
-
-html, body {
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;            
-}
